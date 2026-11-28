@@ -78,7 +78,7 @@
                         <h4>É representante de uma ONG?</h4>
                         <p>Descubra como cadastrar sua instituição para receber livros e apostilas arrecadados.</p>
                         <a href="{{ route('publico.ongs.index') }}" class="btn-banner-ong">
-                            Ver ONGs Cadastradas <i class="fa-solid fa-arrow-right"></i>
+                            Ver ONGs Cadastradas <i class="fa-solid fa-chevron-right"></i>
                         </a>
                     </div>
                 </div>

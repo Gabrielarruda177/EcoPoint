@@ -15,7 +15,7 @@
 .diretorio-section a {
     text-decoration: none;
     color: #1e3a1a;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     font-weight: 500;
     transition: color 0.2s ease;
 }
@@ -26,15 +26,13 @@
 }
 
 .diretorio-section span {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     color: #4a5568;
-    display: inline-flex;
-    align-items: center;
 }
 
 .diretorio-section span i {
-    font-size: 10px;
-    padding: 0 10px;
+    font-size: 8px;
+    padding: 0px 8px;   
     color: #718096;
 }
 
@@ -244,6 +242,10 @@
 .btn-banner-ong:hover {
     background-color: #ffffff;
     transform: translateX(2px);
+}
+
+.btn-banner-ong .fa-chevron-right{
+    font-size: 8px;
 }
 
 /* ------------------------------------------------------------

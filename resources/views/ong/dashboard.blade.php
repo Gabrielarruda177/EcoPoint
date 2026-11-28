@@ -17,7 +17,9 @@
         <div class="dashboard-header-content">
             <div>
                 <div class="dashboard-banner-brand">
-                    <img src="{{ asset('img/logo-ecopoints.png') }}" alt="EcoPoints - Painel da Instituição" class="dashboard-banner-logo">
+                    <a href="{{ route('publico.home') }}">
+                        <img src="{{ asset('img/logo-principal-fundo-escuro.png') }}" alt="EcoPoints - Painel da Instituição" class="dashboard-banner-logo">
+                    </a>
                 </div>
                 <h1 class="dashboard-title">Painel da Instituição</h1>
                 <p class="dashboard-welcome">

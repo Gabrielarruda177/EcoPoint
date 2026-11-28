@@ -17,16 +17,14 @@ Placeholder note
 }*/
 
 main{
-    max-width: 1100px;
-    margin: 50px auto;
-}
+    max-width: 1200px;
+    margin: 50px auto 70px;
+    padding: 0 20px;
 
-h2{
-    font-size: 2.15rem;
+    width: 100%;
 }
 
 h3{
-    font-size: 1rem;
     margin-bottom: 8px;
     padding-bottom: 0;
 }
@@ -36,6 +34,21 @@ p{
     margin: 0;
     padding: 0;
 }
+
+.diretorio-section a{
+    font-size: 0.8rem;
+
+}
+
+i {
+    font-size: 0.8rem;
+
+}
+
+a, a:link, a:visited, a:active {
+    text-decoration: none;
+}
+
 
 /*============================================================
     1. NAVBAR
@@ -53,8 +66,13 @@ p{
 
 .diretorio-section a{
     text-decoration: none;
-    color: #000;
-    font-size: 0.8rem;
+    color:#272a29;
+    transition: color 0.2s ease;
+}
+
+.diretorio-section a:hover {
+    color: #5facd9;
+    text-decoration: underline;
 }
 
 .diretorio-section a i{
@@ -94,21 +112,38 @@ p{
 
 .resumo-infos-box{
     display: inline-flex;
+    align-items: center;
     gap: 10px;
 
     margin-top: -18px;
 }
 
 .resumo-infos-box p{
-    max-width: 60%;
-    height: auto;
+    width: max-content;
+    max-width: none;
+    height: 30px;
 
-    color: #000;
+    color: #272a29;
     background-color: #fbfbfb;
     border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 
-    padding: 1px 8px;
+    padding: 5px 8px;
     font-size: 0.8rem;
+}
+
+.resumo-infos-box p:hover {
+    animation: pula 0.5s ease;
+}
+
+p.aberto {
+    color: #a2dc58;
+    border: 2px solid #a2dc58;
+}
+
+p.fechado {
+    color: #dc5c58;
+    border: 2px solid #dc5c58;
 }
 
 .itens-infos-box{
@@ -132,6 +167,7 @@ p{
     margin-right: 10px;
 }
 
+
 /*============================================================
     3.1.3 MATERIAIS ACEITOS
   ============================================================*/
@@ -148,11 +184,16 @@ p{
     height: auto;
     word-wrap: break-word;
 
-    color: #000;
+    color: #272a29;
     background-color: #fbfbfb;
     border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 
     padding: 1px 8px;
+}
+
+.materiais-lista p:hover {
+    animation: pula 0.5s ease;
 }
 
 .materiais-lista p i{
@@ -167,19 +208,19 @@ p{
 }
 
 .materiais-lista p:has(.fa-check){
-    background-color: #f3fbf2;
+    background-color: #f3f8ee;
 }
 
 .materiais-lista .fa-check{
-    color: #54c845;
+    color: #a2dc58;
 }
 
 .materiais-lista p:has(.fa-xmark){
-    background-color: #fbf2f2;
+    background-color: #f8ebeb;
 }
 
 .materiais-lista .fa-xmark{
-    color: #c84545;
+    color: #dc5c58;
 }
 
 /*============================================================
@@ -241,6 +282,7 @@ p{
     object-position: center;
 
     border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   }
 
 .ong-card{
@@ -256,6 +298,15 @@ p{
     padding: 14px 20px;
 
     background-color: #fbfbfb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ong-card:hover{
+    animation: pula 0.5s ease;
+}
+
+.ong-card:link, .ong-card:visited, .ong-card:hover, .ong-card:active{
+    color: inherit;
 }
 
 .ong-main-infos{
@@ -277,11 +328,8 @@ p{
     border-radius: 15px;   
 }
 
-.ong-main-infos p{
-    font-weight: 600;
-}
 
-.ong-card a{
+.ong-card span{
     font-size: 0.8rem;
     text-decoration: none;
 
@@ -291,13 +339,26 @@ p{
     gap: 10px;
 
     color:#fbfbfb;
-    background-color: #c7c7c7;
+    background-color: #5facd9;
     border-radius: 15px;
 
     padding: 1px 8px;   
 }
 
-.ong-card a i{
+.ong-card span:hover{
+    animation: pula 0.5s ease;
+}
+
+.ong-card span i{
     font-size: 8px;
 }
 
+/*-------------*/
+@keyframes pula {
+    50% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}

@@ -4,45 +4,78 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
 
+
+main{
+    max-width: 1200px;
+    margin: 50px auto 70px;
+    padding: 0 20px;
+
+    width: 100%;
+}
+
+h3{
+    margin-bottom: 8px;
+    padding-bottom: 0;
+}
+
+p{
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 0;
+}
+
+.diretorio-section a{
+    font-size: 0.8rem;
+}
+
+i {
+    font-size: 0.8rem;
+
+}
+
+a, a:link, a:visited, a:active {
+    text-decoration: none;
+}
+
 /*Estilização Início*/
 
 #inicio {
-    margin-block: 5rem;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 0.5rem;
+    gap: 5%;
 }
 
 #inicio #resume {
-    margin: 0 1rem;
-    min-width: 430px;
-    width: 52vw;
-    min-height: 80vh;
+    min-width: 30%;
+    width: 55%;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: start;
     font-family: 'Arimo';
+
+    white-space: normal;
+    overflow-wrap: break-word;
+    min-width: 0;
 }
 
 #inicio #resume #p-back {
-    width: 350px;
+    width: 250px;
     border-radius: 180px;
     background-color: #fff;
     color: #466F37;
-    font-weight: bolder;
+    font-weight: 800;
     text-align: center;
     box-shadow: 0px 4px 12px #3f74303c;
     margin: 1.3rem 0.4rem;
     padding: 5px;
-    font-size: 17px;
 }
 
 #inicio #resume #principal {
-    font-size: 90px;
-    font-weight: bolder;
-    line-height: 100px;
+    font-size: 2.5rem;
+    font-weight: 800;
 }
 
 #inicio #resume #principal .blue{
@@ -54,11 +87,12 @@
 }
 
 #inicio #resume #subtitle {
-    width: 54rem;
-    font-size: 28px;
+    width: 100%;
     color: #667558;
     margin: 1.5rem 0;
     padding: 0.2rem 1.7rem 0.2rem 0;
+
+    font-weight: 300;
 }
 
 #inicio #resume #click {
@@ -76,7 +110,7 @@
     margin-bottom: 2rem;
     font-size: 25px;
     text-decoration: none;
-    font-weight: bolder;
+    font-weight: 800;
     border-radius: 180px;
     padding: 10px 15px;
     word-spacing: 3px;
@@ -104,6 +138,7 @@
 
 #inicio #resume #click #a-noback:hover {
     animation: pular 0.5s ease;
+    box-shadow: 5px 6px 12px #7e7e7e72;
 }
 
 #inicio #resume #add-info {
@@ -115,28 +150,28 @@
 #inicio #resume #add-info .block {
     margin: 1.3rem 0.3rem;
 }
+#inicio #resume #add-info .block:hover {
+    animation: pular 0.5s ease;
+}
 
 #inicio #resume #add-info .block .title {
-    font-size: 30px;
-    font-weight: bolder;
+    font-weight: 800;
     color: #2A7696;
 }
 
 #inicio #resume #add-info .block .subtitle {
-    font-size: 19px;
-    font-weight: bolder;
+    font-weight: 800;
     color: #848D7A;
 }
 
-
+/*SIMPLE MAP*/
 #inicio #simple-map {
     border-radius: 40px;
     background-color: #fff;
-    margin: 0 1rem;
     min-width: 430px;
-    width: 40vw;
-    min-height: 65vh;
-    height: 70vh;
+    width: 35%;
+    min-height: 0;
+    height: 100%;
     box-shadow: 4px 3px 12px #89898970;
     padding: 32px;
     font-family: 'Arimo';
@@ -166,14 +201,13 @@
 }
 
 #inicio #simple-map #name-ecopoint {
-    font-size: 18px;
     color: #7C807F;
     margin: 5px 0;
 }
 
 #inicio #simple-map #resumed-map {
-    min-height: 22vh;
-    height: 22vh;
+    min-height: 10vh;
+    height: 20vh;
     border: none;
     border-radius: 24px;
     position: relative;
@@ -224,30 +258,28 @@
     font-weight: bold;
     box-shadow: 2px 3px 12px #a2a2a28e;
     color: #34748D;
-    font-size: 19px;
     z-index: 1000;
 }
 
 #inicio #simple-map #link {
     text-decoration: none;  
-    width: 320px;
+    width: 200px;
     margin: 13px 14px;
     align-self: flex-end;
 }
 
 #inicio #simple-map #link p {
-    width: 335px;
+    width: auto;
     align-content: center;
     background-color: #57AFE1;
     color: #fff;
     text-align: center;
-    font-weight: bold;
-    font-size: 19px;
+    font-weight: 800;
     border-radius: 180px;
     padding: 10px 7px;
 }
 
-#inicio #simple-map #link:hover p {
+#inicio #simple-map #link:hover{
     animation: pula 0.5s ease;
 }
 
@@ -271,15 +303,13 @@
     font-weight: bolder;
     text-align: center;
     padding: 5px;
-    font-size: 16px;
     letter-spacing: 0.1rem;
 }
 
 #local #title-group #title {
-    width: 800px;
+    width: 700px;
     text-align: center;
-    font-size: 46px;
-    font-weight: bolder;
+    font-size: 3rem;
 }
 
 #local #title-group #subtitle {
@@ -294,9 +324,12 @@
     box-shadow: 3px 4px 12px #48484883;
     padding: 10px;
     border-radius: 25px;
-    gap: 2.3rem;
-    width: 70vw;
+    gap: 1.5rem;
+    width: 100%;
     margin-block: 2rem;
+
+    flex-wrap: wrap;
+    box-sizing: border-box;
 }
 
 #local #inputs #pesquisa {
@@ -306,24 +339,29 @@
     background-color: #dedede;
     border-radius: 180px;
     width: 50%;
+    height: 50px;
     margin: 0.2rem;
-    gap: 0.5rem;
-    padding: 7px 5px;
+    gap: 1rem;
+    padding: 7px 10px;
+
+    flex: 1 1 300px;   
+    min-width: 0;
 }
 
-#local #inputs #pesquisa img {
-    width: 5%;
+#local #inputs #pesquisa i {
+    font-size: 1.2rem;
+    padding-bottom: 2px;
 }
 
-#local #inputs #pesquisa img:active {
+#local #inputs #pesquisa i:active {
     transform: scale(0.9);
 }
 
 #local #inputs #pesquisa input {
     width: 65%;
     padding-block: 15px;
-    font-size: 16px;
     background: none;
+    font-size: 0.9rem;
     border: none;
 }
 
@@ -334,9 +372,7 @@
 #local #inputs #pesquisa button {
     background-color: #55AFE3;
     border-radius: 180px;
-    font-size: 16px;
     border: none;
-    font-weight: bolder;
     width: 25%;
 }
 
@@ -348,49 +384,69 @@
     transform: scale(0.9);
 }
 
-#local #inputs #pesquisa button p {
+#local #inputs #pesquisa button h3 {
     color: #fff;
-    margin: 15px 10px;
+    margin: 10px 10px;
 }
 
 #local #inputs select {
-    border: 1px solid #b2b2b2;
+    border: 2px solid #b2b2b2;
     border-radius: 180px;
-    padding: 20px 10px;
-    font-size: 17px;
-    font-weight: bolder;
+    padding: 10px 10px;
+    font-size: 1rem;
+    font-weight: 800;
+    height: 50px;
+    color: #b2b2b2;
 } 
 
 #local #inputs select:hover {
     transform: scale(1.05);
 }
 
+option:checked,
+option:hover {
+  background-color: #55AFE1;
+  box-shadow: 0 0 10px 100px #55AFE1 inset;
+  color: #fff;
+  border-radius: 50px;
+}
+
 #local #inputs #btn-centralizar {
-    border: 1px solid #b2b2b2;
+    border: 2px solid #b2b2b2;
     border-radius: 180px;
-    padding: 20px 10px;
-    font-size: 17px;
+    padding: 10px 10px;
+    font-size: 1rem;
     background: none;
-    font-weight: bolder;
+    font-weight: 800;
+    height: 50px;
+    color: #b2b2b2;
 } 
 
 #local #inputs #btn-centralizar:hover {
     transform: scale(1.05);
 }
 
+/*MAP AREA*/
 #local #map-area {
     display: flex;
     justify-content: center;
-    width: 70%;
+    width: 100%;
     margin-block: 2rem;
+
+    min-height: 50vh;
+    height: 50vh;
+    flex-wrap: wrap;
 }
 
 #local #map-area #map-local {
+    min-width: 45%;
     width: 70%;
-    height: 500px;
     border-radius: 20px;
     box-shadow: 4px 3px 12px #858585b9;
     outline: none;
+
+    position: relative;
+    overflow: hidden;
 }
 
 #local #map-area #map-local .main-box-pin {
@@ -422,9 +478,9 @@
 #local #map-area #simple-desc {
     background-color: #fff;
     box-shadow: 4px 3px 12px #858585b9;
+    min-width: 0;
     width: 25%;
     margin-left: 5%;
-    height: 500px;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
@@ -436,27 +492,28 @@
     margin: 1rem;
     padding: 5px 10px;
     border-radius: 180px;
-    font-size: 14px;
     box-shadow: 1px 2px 10px #8080806c;
     background-color: #E2F3D1;
     color: #36682B;
-    font-weight: bolder;
+    font-weight: 500;
     width: 50%;
     text-align: center  ;
 }
 
 #local #map-area #simple-desc #nome-ecoponto {
-    font-size: 20px;
-    font-weight: bolder;
     margin: 0.3rem 1.2rem;
     width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 #local #map-area #simple-desc .detalhes {
     margin: 0.3rem 1.2rem;
     display: flex;
-    gap: 0.2rem;
+    gap: 1rem;
     width: calc(100% - 2.4rem);
+
+    align-items: center;
 }
 
 #local #map-area #simple-desc .detalhes .p-detalhes {
@@ -475,13 +532,17 @@
     background-color: #DDF2FF;
     border-radius: 10px;
     margin: 0.5rem 1.2rem;
-    padding: 3px;
+    padding: 3px 4px;
+
+    gap: 0.8rem;
 }
 
 #local #map-area #simple-desc #ong-responsavel #ong-ponto {
-    font-size: 14px;
+    font-size: 0.9rem;
     color: #307093;
-    font-weight: bolder;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 #local #map-area #simple-desc #see-details {
@@ -504,11 +565,13 @@
     transform: scale(0.99);
 }
 
-#local #map-area #simple-desc #see-details p {
+#local #map-area #simple-desc #see-details h3 {
     align-content: center;
     color: #fff;
-    font-weight: bold;
-    font-size: 17px;
+    font-weight: 700;
+    
+    margin: 0;
+    padding: 0;
 }
 
 @keyframes pular {

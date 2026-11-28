@@ -3,30 +3,19 @@
    public/css/publico/ongs-show.css
    ============================================================ */
 
-/* Divider 
-.ong-show-divider {
-    margin: 1rem 0;
-    border: 0;
-    border-top: 1px solid #e2e8f0;
-}
+/*ROTA COLORS*/
 
- Placeholder note 
-.ong-show-placeholder {
-    color: #718096;
-    font-style: italic;
-}*/
+/*CCS GERAL*/
 
 main{
-    max-width: 1100px;
-    margin: 50px auto;
-}
+    max-width: 1200px;
+    margin: 25px auto 70px;
+    padding: 0 20px;
 
-h2{
-    font-size: 2.15rem;
+    width: 100%;
 }
 
 h3{
-    font-size: 1rem;
     margin-bottom: 2px;
     padding-bottom: 0;
 }
@@ -35,6 +24,19 @@ p{
     font-size: 0.9rem;
     margin: 0;
     padding: 0;
+}
+
+.diretorio-section a{
+    font-size: 0.8rem;
+}
+
+i {
+    font-size: 0.8rem;
+
+}
+
+a, a:link, a:visited, a:active {
+    text-decoration: none;
 }
 
 /*============================================================
@@ -63,7 +65,7 @@ p{
 
 #content-section{
     display: flex;
-    gap: 10%;
+    gap: 5%;
 }
 
 /*============================================================
@@ -77,7 +79,7 @@ p{
     gap: 24px;
 
     box-sizing: border-box;
-    width: 60%;
+    width: 65%;
     height: auto;
 }
 
