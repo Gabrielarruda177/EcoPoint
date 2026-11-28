@@ -420,3 +420,7 @@ footer .copyright-txt{
         font-size: 17px;
     }
 }
+
+main {
+    flex: 1;
+}

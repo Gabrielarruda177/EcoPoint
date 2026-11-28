@@ -15,7 +15,7 @@
             Sobre Nós
         </a>
     </section>
-
+<!--
     <section id="master">
         <div id="content">
             <h1>EDUCAÇÃO E SUSTENTABILIDADE</h1>
@@ -28,17 +28,30 @@
             </p>
 
             <p class="paragrafo">
-                alinhado aos princípios <span class="destaque">ESG</span> e aos <span class="destaque">Objetivos de Desenvolvimento Sustentável</span>
+                alinhado aos princípios <span class="destaque">ESG</span> e aos <span class="destaque">Objetivos de Desenvolvimento Sustentável</span>-->
+    <section id="master">
+        <div id="content">
+            <p id="p-back">EDUCAÇÃO E SUSTENTABILIDADE</p>
+
+            <p id="title">Uma nova história começa quando um livro circula.</h1>
+                
+            <p class="paragrafo">
+                O <span class="destaque">EcoPoints</span> é uma plataforma acadêmica desenvolvida para aproximar cidadãos que desejam 
+                doar livros didáticos, acadêmicos e apostilas de instituições e ONGs comprometidas com a democratização do conhecimento.            
+            </p>
+
+            <p class="paragrafo">
+                Alinhado aos princípios <span class="destaque">ESG</span> e aos <span class="destaque">Objetivos de Desenvolvimento Sustentável</span>
                 (ODS 4 - Educação de Qualidade e ODS 12 - Consumo e Produção Responsáveis), nosso propósito é combater o descarte inadequado de papel e garantir
                 que materiais de estudo continuem impulsionando sonhos.
             </p>
 
             <a href="{{ route('publico.home') }}#local">
-                <h3>Encontre um ponto próximo <i class="fa-solid fa-chevron-right"></i> </h3>
+                <h3>Encontre um ponto próximo &rarr;<i class="fa-solid fa-chevron-right"></i> </h3>
             </a>
         </div>
         <div id="img">
-            <img src="{{ asset('img/bibliotecas.png') }}" alt="foto-geral">
+            <img src="{{ asset('img/bibliotecas.png') }}" alt="Biblioteca com estantes de livros">
         </div>
     </section>
 @endsection
