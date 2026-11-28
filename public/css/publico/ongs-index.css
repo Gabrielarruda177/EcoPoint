@@ -157,7 +157,10 @@ input[type="search"]::-webkit-search-cancel-button {
 .ong-logo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 4px;
+    box-sizing: border-box;
 }
 
 /* Conteúdo de Texto */
@@ -339,7 +342,23 @@ input[type="search"]::-webkit-search-cancel-button {
 
     .card-ong {
         height: 78px;
-        padding: 8px 12px 8px 84px;
+        padding: 8px 12px 8px 82px;
         border-radius: 40px 14px 14px 40px;
+    }
+
+    .ong-logo {
+        width: 72px;
+        height: 72px;
+    }
+}
+
+@media (max-width: 400px) {
+    .container-asOngs h1 {
+        font-size: 32px;
+        top: -22px;
+    }
+
+    .ong-info h2 {
+        font-size: 16px;
     }
 }

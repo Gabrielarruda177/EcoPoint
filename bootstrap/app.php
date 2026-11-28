@@ -15,6 +15,7 @@ return Application::configure(basePath: dirname(__DIR__))
         // Alias para verificação de perfil de usuário (ex: 'perfil:admin' ou 'perfil:ong')
         $middleware->alias([
             'perfil' => \App\Http\Middleware\VerificarPerfil::class,
+            'exigir.troca.senha' => \App\Http\Middleware\ExigirTrocaDeSenha::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
