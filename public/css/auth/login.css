@@ -323,6 +323,41 @@ body.login-ong-theme header .nav-container .menu-toggle span {
     color: #B08968;
 }
 
+.login-input-has-toggle {
+    padding-right: 2.65rem;
+}
+
+.login-password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #7D917D;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.login-password-toggle:hover {
+    color: #1D2B1E;
+    background-color: rgba(80, 99, 69, 0.08);
+}
+
+.ong-box .login-password-toggle {
+    color: #B08968;
+}
+
+.ong-box .login-password-toggle:hover {
+    color: #6F4E37;
+    background-color: rgba(111, 78, 55, 0.08);
+}
+
 .login-input {
     width: 100%;
     padding: 0.65rem 0.85rem 0.65rem 2.35rem;
@@ -434,6 +469,50 @@ body.login-ong-theme header .nav-container .menu-toggle span {
     padding: 0.65rem 0.9rem;
     font-size: 0.82rem;
     margin-bottom: 1rem;
+}
+
+.login-alert-warning {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    color: #92400E;
+    border-radius: 10px;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.82rem;
+    margin-bottom: 1rem;
+}
+
+.login-first-access-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    color: #166534;
+    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.82rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.login-first-access-banner .first-access-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: #15803D;
+}
+
+.login-first-access-banner strong {
+    display: block;
+    font-size: 0.84rem;
+    margin-bottom: 0.15rem;
+}
+
+.login-first-access-banner p {
+    margin: 0;
+}
+
+.ong-fields-transition {
+    transition: opacity 0.3s ease;
 }
 
 .quick-cred-card {
@@ -569,5 +648,20 @@ body.login-ong-theme header .nav-container .menu-toggle span {
         display: flex;
         opacity: 1;
         pointer-events: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-box {
+        padding: 1.35rem 1rem;
+    }
+
+    .login-title {
+        font-size: 1.35rem;
+    }
+
+    .quick-cred-card {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
