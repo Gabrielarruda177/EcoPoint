@@ -56,7 +56,10 @@ Route::name('publico.')->group(function () {
 | 3. Rotas do Perfil ONG (Área autenticada da instituição)
 |--------------------------------------------------------------------------
 */
-Route::prefix('ong')->name('ong.')->middleware(['auth', 'perfil:ong'])->group(function () {
+Route::prefix('ong')->name('ong.')->middleware(['auth', 'perfil:ong', 'exigir.troca.senha'])->group(function () {
+    // Primeiro Acesso: Definição da nova senha definitiva
+    Route::post('/primeiro-acesso/trocar-senha', [LoginController::class, 'trocarSenhaPrimeiroAcesso'])->name('primeiro-acesso.trocar-senha');
+
     // Dashboard da ONG
     Route::get('/dashboard', [OngDashboardController::class, 'index'])->name('dashboard');
 

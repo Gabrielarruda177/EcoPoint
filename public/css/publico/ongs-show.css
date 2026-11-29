@@ -72,8 +72,10 @@
     width: 90px;
     height: 90px;
     border-radius: 18px;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.92);
     border: 2px solid rgba(255,255,255,0.25);
+    padding: 4px;
+    box-sizing: border-box;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -83,8 +85,8 @@
 .ong-hero-logo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    border-radius: 16px;
+    object-fit: contain;
+    border-radius: 12px;
 }
 
 .ong-hero-label {
@@ -198,15 +200,20 @@
 .ecoponto-thumb {
     position: relative;
     width: 100%;
-    height: 130px;
+    height: auto;
+    min-height: 120px;
     overflow: hidden;
-    background: #d4e8c8;
+    background: #f0f7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .ecoponto-thumb img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    max-height: 260px;
+    object-fit: contain;
     display: block;
     transition: transform 0.3s ease;
 }
@@ -321,16 +328,18 @@
     overflow: hidden;
     margin: 0 auto 1rem;
     border: 2px solid #deecd5;
+    padding: 4px;
+    box-sizing: border-box;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f0f7eb;
+    background: #ffffff;
 }
 
 .ong-contact-logo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .ong-contact-name {
@@ -449,7 +458,15 @@
 }
 
 @media (max-width: 600px) {
+    .ong-show-container { padding: 1.25rem 1rem 2.5rem; }
+    .ong-hero { padding: 1.5rem 1rem; border-radius: 14px; }
     .ong-hero-name { font-size: 1.5rem; }
     .ong-section { padding: 1.25rem; }
+    .ong-contact-card { padding: 1.25rem; }
     .ecopontos-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 400px) {
+    .ong-hero-name { font-size: 1.3rem; }
+    .ong-contact-stats { grid-template-columns: 1fr; }
 }

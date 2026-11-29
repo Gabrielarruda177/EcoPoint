@@ -22,6 +22,7 @@ class User extends Authenticatable
         'email',
         'password',
         'role', // 'admin' ou 'ong'
+        'precisa_trocar_senha',
     ];
 
     /**
@@ -42,6 +43,7 @@ class User extends Authenticatable
         return [
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'precisa_trocar_senha' => 'boolean',
         ];
     }
 
