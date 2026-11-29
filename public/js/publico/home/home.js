@@ -141,8 +141,12 @@ async function carregarPontosDoBanco() {
         let lng = parseFloat(ponto.longitude);
 
         if (isNaN(lat) || isNaN(lng)) {
-            const enderecoCompleto = `${ponto.endereco}, ${ponto.numero || ''} - ${ponto.bairro || ''}, ${ponto.cidade || 'São Paulo'} - ${ponto.estado || 'SP'}`;
+            const enderecoCompleto = `${ponto.endereco}, ${ponto.numero || ''}, ${ponto.cidade || 'São Paulo'} - ${ponto.estado || 'SP'}`;
             const coords = await geocodificarNominatim(enderecoCompleto);
+
+            if (!coords) {
+                console.warn('Não foi possível achar coordenadas para:', ponto.nome, enderecoCompleto);
+            }
 
             if (coords) {
                 lat = coords.lat;
