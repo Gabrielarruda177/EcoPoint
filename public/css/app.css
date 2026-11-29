@@ -416,40 +416,19 @@ footer .copyright-txt {
         z-index: 1;
     }
 
-    /* Responsividade do rodapé para telas menores */
-    footer {
-        padding: 2rem 1.5rem;
-    }
-
-    .footer-content {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 2rem;
-    }
-
-    .sobre-nos-footer, .ecopoints-footer, .areas-restritas-footer,
-    .fale-conosco-footer, .academico-footer {
-        width: 100%;
-        align-items: center;
-    }
 
     .fale-conosco-footer ul li {
         display: flex;
         justify-content: center;
         align-items: center;
     }
+
 }
 
 /*MOBILE - FOOTER*/
 @media(max-width: 768px) {
 
-    header
-
     footer {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: left;
         padding: 2rem 1.5rem;
     }
 
@@ -462,7 +441,23 @@ footer .copyright-txt {
         gap: 2.5rem;
     }
 
+    .ecopoints-footer, .areas-restritas-footer,
+    .fale-conosco-footer {
+        width: 100%;
+    }
+
+    .sobre-nos-footer, .academico-footer {
+        width: 60%;
+    }
+
+    .fale-conosco-footer ul li {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
 }
+
 
 
 @keyframes pula {
