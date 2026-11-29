@@ -322,6 +322,7 @@ a, a:link, a:visited, a:active {
 #local #inputs {
     display: flex;
     align-items: center;
+    justify-content: center;
     background-color: #fff;
     box-shadow: 3px 4px 12px #48484883;
     padding: 10px;
@@ -339,12 +340,11 @@ a, a:link, a:visited, a:active {
     justify-content: center;
     background-color: #dedede;
     border-radius: 180px;
-    width: 60%;
+    width: 42%;
     height: 50px;
     margin: 0.2rem;
     gap: 1rem;
     padding: 7px 10px;
-    flex: 1 1 220px;   
     min-width: 0;
 }
 
