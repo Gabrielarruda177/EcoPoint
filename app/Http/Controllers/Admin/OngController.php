@@ -80,6 +80,7 @@ class OngController extends Controller
                     'email' => $dados['email'],
                     'password' => Hash::make($senhaTemporaria),
                     'role' => 'ong',
+                    'precisa_trocar_senha' => true,
                 ]);
 
                 return Ong::create([

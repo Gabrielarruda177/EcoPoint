@@ -43,8 +43,7 @@ Route::name('publico.')->group(function () {
     Route::get('/fale-conosco', [PublicoHomeController::class, 'contato'])->name('contato');
     Route::post('/fale-conosco', [PublicoHomeController::class, 'enviarContato'])->name('contato.enviar');
 
-    // Consulta de pontos de coleta e detalhes
-    Route::get('/pontos', [PublicoPontoDeColetaController::class, 'index'])->name('pontos.index');
+    // Consulta de detalhes de pontos de coleta
     Route::get('/pontos/{ponto}', [PublicoPontoDeColetaController::class, 'show'])->name('pontos.show');
 
     // Consulta do perfil institucional da ONG
@@ -57,7 +56,10 @@ Route::name('publico.')->group(function () {
 | 3. Rotas do Perfil ONG (Área autenticada da instituição)
 |--------------------------------------------------------------------------
 */
-Route::prefix('ong')->name('ong.')->middleware(['auth', 'perfil:ong'])->group(function () {
+Route::prefix('ong')->name('ong.')->middleware(['auth', 'perfil:ong', 'exigir.troca.senha'])->group(function () {
+    // Primeiro Acesso: Definição da nova senha definitiva
+    Route::post('/primeiro-acesso/trocar-senha', [LoginController::class, 'trocarSenhaPrimeiroAcesso'])->name('primeiro-acesso.trocar-senha');
+
     // Dashboard da ONG
     Route::get('/dashboard', [OngDashboardController::class, 'index'])->name('dashboard');
 
