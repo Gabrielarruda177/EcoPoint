@@ -368,9 +368,14 @@ footer .copyright-txt{
 }
 
 @media (max-width: 1000px) {
+
+    header {
+        padding: 1rem;
+    }
+
     header .nav-container {
         justify-content: space-between;
-        padding: 0 1.5rem;
+        padding: 0 0.5rem;
     }
 
     header .nav-container div {
@@ -401,9 +406,11 @@ footer .copyright-txt{
     }
 
     header .nav-container nav a {
-        margin: 0 1rem;
-        width: 90vw;
-        border-bottom: 0.1rem solid #000;        
+        margin: 0 0.5rem;
+        width: auto;
+        display: block;
+        border-bottom: 0.1rem solid #000;  
+        padding-bottom: 0.5rem;      
     }
 
     header .nav-container #nav-links.ativo {
@@ -417,6 +424,8 @@ footer .copyright-txt{
 
 /*MOBILE - FOOTER*/
 @media(max-width: 768px) {
+
+    header
 
     footer {
         flex-direction: column;
