@@ -192,6 +192,24 @@ a, a:link, a:visited, a:active {
     }
 
     #master #img img {
-        height: 280px;
+        height: auto;
+        max-height: 320px;
+    }
+}
+
+@media (max-width: 540px) {
+    #master {
+        padding: 28px 5%;
+        gap: 28px;
+    }
+
+    #master #content #title {
+        font-size: 28px;
+    }
+
+    #master #content .btn-ecopoint {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
     }
 }

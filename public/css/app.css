@@ -4,7 +4,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
 
-/* Estlização geral site */
+/* Estilização geral site */
 /* Reset */
 * {
     box-sizing: border-box;
@@ -223,11 +223,10 @@ main {
 /* ---- Footer ---- */
 footer {
     color: #f4f4f4;
-    border-top: 2px solid #f4f4f4;
+    border-top: 1px solid #f4f4f4;
     background: #775d46;    
 
     padding: 2rem 12rem;
-
     display: flex;
     flex-direction: column;
     gap: 3rem;
@@ -237,7 +236,6 @@ footer {
     display: flex;
     flex-wrap: wrap;
     gap: 50px;
-
     justify-content: center;
     text-align: left;
 
@@ -246,50 +244,46 @@ footer {
 }
 
 .sobre-nos-footer, .ecopoints-footer, .areas-restritas-footer,
-.fale-conosco-footer, .academico-footer{
+.fale-conosco-footer, .academico-footer {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
-
     width: 200px;
 }
 
 .sobre-nos-footer p, .ecopoints-footer ul, .areas-restritas-footer ul,
-.fale-conosco-footer ul, .academico-footer p{
+.fale-conosco-footer ul, .academico-footer p {
     font-size: 0.8rem;
 }
 
-.sobre-nos-footer p, footer ul, footer li, footer a{
+.sobre-nos-footer p, footer ul, footer li, footer a {
     list-style: none;
     text-decoration: none;
     border-bottom: none;
 }
 
-.sobre-nos-footer{
+.sobre-nos-footer {
     width: 250px;
 }
 
-.sobre-nos-footer img{
+.sobre-nos-footer img {
     width: 140.6px;
     height: 40px;
-
     object-fit: cover;
     object-position: center;
-
     padding: 0;
     margin: 0;
 }
 
-.sobre-nos-footer p{
+.sobre-nos-footer p {
     width: 100%;
     overflow-wrap: break-word;
     word-break: break-word;
 }
 
-.sobre-nos-footer a{
+.sobre-nos-footer a {
     font-size: 0.9rem;
     font-weight: 600;
-
     text-decoration: none;
     color: #a2dc58;
 }
@@ -311,17 +305,17 @@ footer {
     text-decoration: underline;
 }
 
-.fale-conosco-footer ul li i{
+.fale-conosco-footer ul li i {
     margin-right: 10px;
 }
 
 .fale-conosco-footer .fa-phone,
-.fale-conosco-footer .fa-envelope{
+.fale-conosco-footer .fa-envelope {
     font-size: 0.75rem;
     width: 0.85rem;
 }
 
-footer .copyright-txt{
+footer .copyright-txt {
     text-align: center;
     font-size: 0.7rem;
 }
@@ -367,6 +361,7 @@ footer .copyright-txt{
     font-size: 0.95rem;
 }
 
+/* ---- Responsividade (Mobile) ---- */
 @media (max-width: 1000px) {
 
     header {
@@ -419,6 +414,30 @@ footer .copyright-txt{
         pointer-events: auto;
         transform: translateY(0);
         z-index: 1;
+    }
+
+    /* Responsividade do rodapé para telas menores */
+    footer {
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .sobre-nos-footer, .ecopoints-footer, .areas-restritas-footer,
+    .fale-conosco-footer, .academico-footer {
+        width: 100%;
+        align-items: center;
+    }
+
+    .fale-conosco-footer ul li {
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }
 

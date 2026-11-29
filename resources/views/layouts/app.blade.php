@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>EcoPoints - @yield('titulo', 'Mapeamento de Coleta de Livros e Apostilas')</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=1.0">
     <link rel="shortcut icon" href="{{ asset('img/icon-ecopoints.webp') }}" type="image/x-icon">
@@ -73,6 +74,7 @@
         @yield('conteudo')
     </main>
 
+    @unless(View::hasSection('semFooter'))
     <footer>
 
         <div class="footer-content">
@@ -141,6 +143,7 @@
         <p class="copyright-txt">EcoPoint &copy; {{ date('Y') }} - Sistema de Mapeamento de Pontos de Coleta de Livros e Apostilas Acadêmicas.</p>
         
     </footer>
+    @endunless
 
     <script src="{{ asset('js/app.js') }}"></script>
 </body>

@@ -278,6 +278,7 @@ p.fechado {
 
     object-fit: cover;
     object-position: center;
+    background-color: #f8fdf5;
 
     border-radius: 15px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
@@ -313,19 +314,23 @@ p.fechado {
     width: 100%;
 
     display: inline-flex;
+    align-items: center;
     gap: 10px;
 }
 
 .ong-main-infos img{
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
 
-    background-color: #c7c7c7;
+    background-color: #ffffff;
+    padding: 2px;
+    box-sizing: border-box;
 
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
 
-    border-radius: 15px;   
+    border-radius: 12px;   
 }
 
 
@@ -362,68 +367,54 @@ p.fechado {
     font-size: 8px;
 }
 
-
-/*============================================================
-    MOBILE
-  ============================================================*/
-@media(max-width: 768px) {
+/* ============================================================
+   4. RESPONSIVIDADE
+   ============================================================ */
+@media (max-width: 960px) {
+    main {
+        margin: 28px auto;
+        padding: 0 1.25rem;
+        box-sizing: border-box;
+    }
 
     #content-section {
         flex-direction: column;
-        align-items: stretch;
-        text-align: left;
-        gap: 3rem;
-        padding: 2rem 1.5rem;
+        gap: 2rem;
     }
 
-    .left-content-container, .right-content-container {
+    .left-content-container,
+    .ong-img-box {
         width: 100%;
+    }
+
+    .ong-card {
         max-width: 100%;
     }
+}
 
-    .left-content-container h1 { font-size: 1.5rem; }
+@media (max-width: 600px) {
+    main {
+        margin: 20px auto;
+        padding: 0 1rem;
+    }
 
-    .left-content-container .materiais-box {
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
+    h2 {
+        font-size: 1.65rem;
+    }
+
+    .diretorio-section {
         flex-wrap: wrap;
+        gap: 4px;
     }
 
-    .right-content-container {
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
+    .resumo-infos-box {
+        flex-wrap: wrap;
+        margin-top: -10px;
     }
 
-    .right-content-container .ong-img-box img{
-        width: 50vh;
-        height: auto;
+    .resumo-infos-box p,
+    .materiais-lista p {
+        max-width: 100%;
     }
-
-    .right-content-container .ong-img-box .ong-card {
-        width: 50vh;
-        max-width: 60vh;
-        height: auto;
-    }
-
-    .right-content-container .ong-img-box .ong-card img{
-        width: 40px;
-        height: 40px;
-    }
-
-    .right-content-container .ong-img-box .ong-card span{
-        padding: 2px 15px; 
-    }
-
 }
 
-/*-------------*/
-@keyframes pula {
-    50% {
-        transform: translateY(-3px);
-    }
-    100% {
-        transform: translateY(0);
-    }
-}
