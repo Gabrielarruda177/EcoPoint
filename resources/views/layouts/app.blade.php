@@ -16,7 +16,7 @@
         <div class="nav-container">
             <div>
                 <a href="{{ route('publico.home') }}">
-                    <img src="{{ asset('img/logo-ecopoints.webp') }}" alt="Logo">
+                    <img src="{{ asset('img/logo-slogan-fundo-verde-claro.png') }}" alt="Logo">
                 </a>
             </div>
             
@@ -27,7 +27,7 @@
             </button>
                     
             <nav id="nav-links">
-                <h2> <a href="{{ route('publico.home') }}">INÍCIO</a> </h2>
+                <h2> <a href="{{ route('publico.home') }}"> INÍCIO</a> </h2>
                 <h2> <a href="{{ route('publico.sobre') }}">SOBRE NÓS</a> </h2>
                 <h2> <a href="{{ route('publico.ongs.index') }}">AS ONGS</a> </h2>
                 <h2> <a href="{{ route('publico.contato')}}">FALE CONOSCO</a> </h2>
@@ -35,7 +35,7 @@
                 @auth
                     @if(auth()->user()->isAdmin())
                         <a href="{{ route('admin.dashboard') }}" class="nav-btn-panel">
-                            <p>Área da Administrador</p>
+                            <p>Área do Administrador</p>
                         </a>
                     @elseif(auth()->user()->isOng())
                         <a href="{{ route('ong.dashboard') }}" class="nav-btn-panel">
@@ -81,8 +81,7 @@
 
             <div class="sobre-nos-footer">
 
-                <img src="{{ asset('img/logotipo.png') }}" alt="logotipo"></img>
-
+                <img src="{{ asset('img/logo-principal-fundo-escuro.png') }}" alt="logotipo"></img>
                 
 
             <!--<h2>SOBRE NÓS</h2>-->

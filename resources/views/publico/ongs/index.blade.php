@@ -5,11 +5,21 @@
 @section('styles')
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="{{ asset('css/publico/ongs-index.css') }}?v=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> <!--Font Awesome 6 free-->
 @endsection
 
 @section('conteudo')
+    <section class="diretorio-section">
+        <a href="{{ route('publico.home') }}">Início</a>
+        <a style="color: #585858; font-weight: 500; text-decoration: none;">
+            <i class="fa-solid fa-chevron-right"></i>
+            As ONGs
+        </a>
+    </section>
+
     <section id="as-ongs">
         <div class="container-asOngs">
+        
             <h1>As ONGs</h1>
 
             <div class="barraPesquisa-asOngs">
@@ -23,6 +33,7 @@
                     <i class="fa-solid fa-xmark"></i>
                 </button>           
             </div>
+
 
             <div class="box-ongs">
                 @forelse($ongs as $ong)
@@ -52,7 +63,9 @@
                     <p>Nenhuma ONG encontrada com esse nome.</p>
                 </div>
             </div>
+
         </div>    
+ 
     </section>
 
     <script src="{{ asset('js/publico/ongs/index.js') }}"></script>

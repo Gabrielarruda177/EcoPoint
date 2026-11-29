@@ -8,11 +8,19 @@
 @endsection
 
 @section('conteudo')
+    <section id="diretorio-section">
+        <a href="{{ route('publico.home') }}">Início</a>
+        <a style="color: #585858; font-weight: 500; text-decoration: none;">
+            <i class="fa-solid fa-chevron-right"></i>
+            Sobre Nós
+        </a>
+    </section>
+
     <section id="master">
         <div id="content">
-            <p id="p-back">EDUCAÇÃO E SUSTENTABILIDADE</p>
+            <h3 id="p-back">EDUCAÇÃO E SUSTENTABILIDADE</h3>
 
-            <p id="title">Uma nova história começa quando um livro circula.</h1>
+            <h1 id="title">Uma nova história começa quando um livro circula.</h1>
                 
             <p class="paragrafo">
                 O <span class="destaque">EcoPoints</span> é uma plataforma acadêmica desenvolvida para aproximar cidadãos que desejam 
@@ -25,14 +33,12 @@
                 que materiais de estudo continuem impulsionando sonhos.
             </p>
 
-            <a href="{{ route('publico.home') }}" class="btn-ecopoint">
-                Encontre um ponto próximo &rarr;
+            <a href="{{ route('publico.home') }}#local" class="btn-ecopoint">
+                <h3>Encontre um ponto próximo <i class="fa-solid fa-chevron-right"></i> </h3>
             </a>
         </div>
-
         <div id="img">
             <img src="{{ asset('img/bibliotecas.png') }}" alt="Biblioteca com estantes de livros">
         </div>
     </section>
-
 @endsection

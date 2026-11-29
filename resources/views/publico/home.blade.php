@@ -10,18 +10,21 @@
 @section('conteudo')
     <section id="inicio">
         <div id="resume">
-            <p id="p-back">🌱 SEU LIVRO, NO PRÓXIMO PONTO</p>
+            <p id="p-back">
+                <i class="fa-solid fa-seedling"></i>
+                SEU LIVRO, NO PRÓXIMO PONTO
+            </p>
 
-            <p id="principal">
+            <h1 id="principal">
                 Conecte seus livros ao 
                 <span class="blue">próximo leitor</span>
                  com 
                 <span class="green">EcoPoints.</span>
-            </p>
+            </h1>
 
-            <p id="subtitle">
+            <h2 id="subtitle">
                 Encontre pontos de coleta próximos, apoie projetos comunitários de incentivo à leitura e dê vida nova a livros escolares, acadêmicos e apostilas.
-            </p>
+            </h2>
 
             <div id="click">
                 <a href="#local" id="a-back-blue">
@@ -35,15 +38,15 @@
 
             <div id="add-info">
                 <div class="block">
-                    <p class="title">+14.800</p>
+                    <h2 class="title">+14.800</h2>
                     <p class="subtitle">Livros em circulação</p>
                 </div>
                 <div class="block">
-                    <p class="title">+5.9 Ton.</p>
+                    <h2 class="title">+5.9 Ton.</h2>
                     <p class="subtitle">Papel reciclado / reutilizado</p>
                 </div>
                 <div class="block">
-                    <p class="title">100%</p>
+                    <h2 class="title">100%</h2>
                     <p class="subtitle">Acesso comunitário livre</p>
                 </div>
             </div>
@@ -52,7 +55,7 @@
         <div id="simple-map">
             <p id="pin">📍 Rede Ativa em -Local</p>
 
-            <p id="destaque">Ponto em Destaque:</p>
+            <h1 id="destaque">Ponto em Destaque:</h1>
 
             <p id="name-ecopoint">Ecoponto em - Arrecadação aberta para apostilas e manuais técnicos de tecnologia e gestão.<?php /*-Materiais-Aceitos*/ ?></p>
 
@@ -61,24 +64,24 @@
                 <p>📍</p>
             </div>
             
-            <a id="link" href="#">
-                <p>Ver informações completas →</p>
+            <a id="link" href="#" target="_blank">
+                <p>Ver mais informações <i class="fa-solid fa-chevron-right"></i> </p>
             </a>
         </div>
     </section>
 
     <section id="local">
         <div id="title-group">
-            <p id="min-title">MAPEAMENTO EM TEMPO REAL</p>
-            <p id="title">Localize aqui o ponto mais perto de você</p>
+            <h2 id="min-title">MAPEAMENTO EM TEMPO REAL</h2>
+            <h1 id="title">Localize aqui <br> o ponto mais perto de você</h1>
             <p id="subtitle">Busque pelo nome da rua, bairro ou selecione a ONG de sua preferência</p>
         </div>
         <div id="inputs">
             <div id="pesquisa">
-                <img src="{{ asset('img/lupa-icon.png') }}" alt="Lupa" onclick="document.getElementById('input-local').focus()">
+                <i class="fa-solid fa-magnifying-glass"></i>
                 <input type="text" name="local" id="input-local" placeholder="Digite o seu endereço, bairro ou cidade">
                 <button type="button" id="localizar">
-                    <p>Localizar</p>
+                    <h3>Localizar</h3>
                 </button>
             </div>
 
@@ -106,37 +109,37 @@
         <div id="map-area">
             <div id="map-local"></div>
             <div id="simple-desc">
-                <p id="estado"> ● Aberto / Fechado agora</p>
+                <h3 id="estado"> ● Aberto / Fechado agora</h3>
 
-                <p id="nome-ecoponto">Ecoponto XXXXXX</p>
+                <h2 id="nome-ecoponto">Ecoponto XXXXXX</h2>
 
                 <div id="endereco" class="detalhes">
-                    <p id="emoji">📍</p>
+                    <i class="fa-solid fa-location-dot" style="font-size: 0.9rem;"></i>
                     <p id="endereco-ponto" class="p-detalhes">XXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX</p>
                 </div>
                 
                 <div id="referencia" class="detalhes">
-                    <p id="emoji">🧭</p>
-                    <p id="referencia-ponto" class="p-detalhes">XXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX</p>
+                    <i class="fa-regular fa-circle-dot" style="color: #272a29; background: none; border-radius: 50%;"></i>
+                    <p id="referencia-ponto" class="p-detalhes"><span class="principal"> Referência: </span> XXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX</p>
                 </div>
 
                 <div id="hr-funcionamento" class="detalhes">
-                    <p id="emoji">🕑</p>
+                    <i class="fa-regular fa-clock" style="-webkit-text-stroke: 0.2px currentColor;"></i>
                     <p id="hr-funcionamento-ponto" class="p-detalhes">XXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXX</p>
                 </div>
 
                 <div id="telefone" class="detalhes">
-                    <p id="emoji">📞</p>
+                    <i class="fa-solid fa-phone"></i>
                     <p id="telefone-ponto" class="p-detalhes"><span class="principal">Telefone: </span>XXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXX</p>
                 </div>
 
                 <div id="ong-responsavel">
-                    <p id="emoji">🏛️</p>
+                    <i class="fa-solid fa-building-columns"></i>
                     <p id="ong-ponto">ONG Responsável: XXXXXXXXXXXXXXX </p>
                 </div>
 
                 <button id="see-details">
-                    <p>Ver Detalhes Completos ></p>
+                    <h3>Ver mais detalhes <i class="fa-solid fa-chevron-right"></i> </h3>
                 </button>
             </div>
         </div>
