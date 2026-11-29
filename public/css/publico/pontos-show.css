@@ -257,13 +257,14 @@ p.fechado {
 /*============================================================
     3.2 RIGHT CONTENT - ONG + IMG
   ============================================================*/
-  .right-content-container{
+.right-content-container {
+    width: 30%;
     margin: 0;
     padding: 0;
     width: 30%;
   }
 
-  .ong-img-box{
+.ong-img-box {
     display: flex;
     flex-direction: column; 
     gap: 24px;
