@@ -11,7 +11,7 @@
 @section('conteudo')
     <section class="diretorio-section">
         <a href="{{ route('publico.home') }}">Início</a>
-        <a>
+        <a style="color: #585858; font-weight: 500; text-decoration: none;">
             <i class="fa-solid fa-chevron-right"></i>
             As ONGs
         </a>

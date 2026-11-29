@@ -89,15 +89,11 @@ a, a:link, a:visited, a:active {
 
 #inicio #resume #subtitle {
     width: 100%;
-    /*color: #667558;
+    color: #667558;
     margin: 1.5rem 0;
     padding: 0.2rem 1.7rem 0.2rem 0;
 
-    font-weight: 300;*/
-    font-size: 28px;
-    color: #667558;
-    margin: 1.5rem 0;
-    padding: 0.2rem 0;
+    font-weight: 300;
 }
 
 #inicio #resume #click {
@@ -173,12 +169,9 @@ a, a:link, a:visited, a:active {
     border-radius: 40px;
     background-color: #fff;
     min-width: 430px;
-    /*width: 35%;
+    width: 35%;
     min-height: 0;
-    height: 100%;*/
-    width: 40vw;
-    min-height: 65vh;
-    height: fit-content;
+    height: 100%;
     box-shadow: 4px 3px 12px #89898970;
 
     padding: 32px;
@@ -307,7 +300,7 @@ a, a:link, a:visited, a:active {
 }
 
 #local #title-group #min-title {
-    color: #466F37;
+    color: #4E5A4C;
     font-weight: bolder;
     text-align: center;
     padding: 5px;
@@ -318,6 +311,7 @@ a, a:link, a:visited, a:active {
     width: 700px;
     text-align: center;
     font-size: 3rem;
+    color: #234222; 
 }
 
 #local #title-group #subtitle {
@@ -438,25 +432,17 @@ option:hover {
 #local #map-area {
     display: flex;
     justify-content: center;
-    /*width: 100%;
+    width: 100%;
     margin-block: 2rem;
 
     min-height: 50vh;
     height: 50vh;
-    flex-wrap: wrap;*/
-
-    width: 70vw;
-    margin-block: 2rem;
     flex-wrap: wrap;
-    gap: 2rem;
-    
 }
 
 #local #map-area #map-local {
-    /*min-width: 45%;
-    width: 70%;*/
-    min-width: 20rem;
-    height: 500px;
+    min-width: 45%;
+    width: 70%;
     
     border-radius: 20px;
     box-shadow: 4px 3px 12px #858585b9;
@@ -495,12 +481,9 @@ option:hover {
 #local #map-area #simple-desc {
     background-color: #fff;
     box-shadow: 4px 3px 12px #858585b9;
-    /*min-width: 0;
+    min-width: 0;
     width: 25%;
-    margin-left: 5%;*/
-
-    width: 20rem;
-    height: 500px;
+    margin-left: 5%;
     
     border-radius: 20px;
     display: flex;
@@ -523,7 +506,7 @@ option:hover {
 
 #local #map-area #simple-desc #nome-ecoponto {
     margin: 0.3rem 1.2rem;
-    /*width: 100%;*/
+    width: 100%;
     white-space: normal;
     overflow-wrap: anywhere;
 
@@ -816,18 +799,16 @@ option:hover {
 
     #local #inputs #pesquisa {
         flex-wrap: wrap;
-        padding: 10px;
         border-radius: 20px;
     }
 
-    #local #inputs #pesquisa img {
+    #local #inputs #pesquisa i {
         width: 22px;
     }
 
     #local #inputs #pesquisa input {
         flex: 1;
-        width: auto;
-        min-width: 0;
+        width: 30px;
         padding-block: 10px;
     }
 
@@ -929,7 +910,7 @@ option:hover {
     }
 
     #local #map-area #map-local {
-        height: 320px;
+        height: 500px;
         border-radius: 16px;
     }
 
@@ -958,6 +939,15 @@ option:hover {
 
     #local #inputs #pesquisa img {
         width: 18px;
+    }
+}
+
+@keyframes pulando {
+    50% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
     }
 }
 

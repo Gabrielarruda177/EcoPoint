@@ -19,18 +19,24 @@ a, a:link, a:visited, a:active {
 
 /*DIRETÓRIO*/
 .diretorio-section{
-    display: flex;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-end;
     margin-bottom: 0;
 }
 
 .diretorio-section a{
-    text-decoration: none;
     color: #000;
-    font-size: 0.8rem;
+    transition: color 0.2s ease;
+}
+
+.diretorio-section a:hover {
+    color: #5facd9;
+    text-decoration: underline;
 }
 
 .diretorio-section a i{
-    font-size: 8px;
     padding: 0px 8px;
 }
 

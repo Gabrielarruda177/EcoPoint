@@ -15,25 +15,12 @@
             Sobre Nós
         </a>
     </section>
-<!--
+
     <section id="master">
         <div id="content">
-            <h1>EDUCAÇÃO E SUSTENTABILIDADE</h1>
+            <h3 id="p-back">EDUCAÇÃO E SUSTENTABILIDADE</h3>
 
-            <h2>Uma nova história começa quando um livro circula.</h2>
-
-            <p class="paragrafo">
-                <span class="destaque">EcoPoints</span> é uma plataforma acadêmica desenvolvida para aproximar cidadão que desejam 
-                doar livros didáticos, acadêmicos e apostilas para instituições e ONGs comprometidas com a democratização do conhecimento.            
-            </p>
-
-            <p class="paragrafo">
-                alinhado aos princípios <span class="destaque">ESG</span> e aos <span class="destaque">Objetivos de Desenvolvimento Sustentável</span>-->
-    <section id="master">
-        <div id="content">
-            <p id="p-back">EDUCAÇÃO E SUSTENTABILIDADE</p>
-
-            <p id="title">Uma nova história começa quando um livro circula.</h1>
+            <h1 id="title">Uma nova história começa quando um livro circula.</h1>
                 
             <p class="paragrafo">
                 O <span class="destaque">EcoPoints</span> é uma plataforma acadêmica desenvolvida para aproximar cidadãos que desejam 
@@ -46,8 +33,8 @@
                 que materiais de estudo continuem impulsionando sonhos.
             </p>
 
-            <a href="{{ route('publico.home') }}#local">
-                <h3>Encontre um ponto próximo &rarr;<i class="fa-solid fa-chevron-right"></i> </h3>
+            <a href="{{ route('publico.home') }}#local" class="btn-ecopoint">
+                <h3>Encontre um ponto próximo <i class="fa-solid fa-chevron-right"></i> </h3>
             </a>
         </div>
         <div id="img">

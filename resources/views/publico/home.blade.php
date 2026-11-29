@@ -139,7 +139,7 @@
                 </div>
 
                 <button id="see-details">
-                    <h3>Ver Detalhes Completos ></h3>
+                    <h3>Ver mais detalhes <i class="fa-solid fa-chevron-right"></i> </h3>
                 </button>
             </div>
         </div>

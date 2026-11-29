@@ -15,7 +15,7 @@ h3{
     padding-bottom: 0;
 }
 
-p{
+.paragrafo{
     font-size: 0.9rem;
     margin: 0;
     padding: 0;
@@ -59,13 +59,14 @@ a, a:link, a:visited, a:active {
 
 
 /*MASTER*/
-#master {
-    display: flex;
-    gap: 10%;
 
-    flex-wrap: wrap;
-    gap: clamp(16px, 4vw, 48px);
+#master {
+    width: 100%;
+    display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    box-sizing: border-box;
 }
 
 
@@ -76,74 +77,8 @@ a, a:link, a:visited, a:active {
     align-items: flex-start;
     gap: 24px;
 
-    flex: 1 1 400px; min-width: 0;
     width: 80%;
-}
 
-#content h2{
-    font-weight: 500;
-    color: #585858;
-}
-
-#content a{
-    text-decoration: none;  
-    width: 250px;
-    margin-top: 10px;
-    align-self: flex-start;
-}
-
-#content a h3 {
-    width: auto;
-    align-content: center;
-    background-color: #57AFE1;
-    color: #fff;
-    text-align: center;
-    font-weight: 500;
-    border-radius: 180px;
-    padding: 10px 7px;
-}
-
-#content a:hover{
-    animation: pula 0.5s ease;
-}
-
-
-/*IMAGEM*/
-#img {
-    flex: 1 1 400px; min-width: 0; max-width: 100%; 
-    justify-content: flex-end;
-    width: 20%;
-}
-
-#img img{
-    width: 100%;
-    height: 310px;
-
-    object-fit: cover;
-    object-position: center;
-
-    border-radius: 15px;
-}
-    /*min-height: 78.2vh;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-}
-
-#master {
-    width: 100%;
-    max-width: 1240px;
-    padding: 50px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-    box-sizing: border-box;
-}
-
-#master #content {
     flex: 1;
     max-width: 600px;
 }
@@ -152,72 +87,88 @@ a, a:link, a:visited, a:active {
     display: inline-block;
     background-color: #ffffff;
     color: #2f6f2e;
-    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.8px;
     text-transform: uppercase;
     padding: 8px 18px;
     border-radius: 50px;
-    margin: 0 0 24px 0;
+    margin: 30px 0 10px 0;
     box-shadow: 0 2px 8px rgba(46, 71, 45, 0.06);
 }
 
 #master #content #title {
-    font-size: 48px;
+    font-size: 2.5rem;
     font-weight: 800;
     line-height: 1.15;
     color: #234222; 
-    margin: 0 0 26px 0;
+    margin: 0 0 24px 0;
 }
 
 #master #content .paragrafo {
-    font-size: 18px;
     line-height: 1.65;
     color: #466145;
     margin: 0 0 20px 0;
-}
+} 
 
 #master #content .destaque {
     font-weight: 700;
     color: #234222;
 }
 
-#master #content .btn-ecopoint {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 16px;
-    padding: 15px 32px;
-    background-color: #54a8e0;
-    color: #ffffff;
-    font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-    border-radius: 50px;
-    box-shadow: 0 4px 12px rgba(84, 168, 224, 0.35);
+#content a{
+    text-decoration: none;  
+    width: 250px;
+    margin-top: 10px;
+
+    align-self: flex-start;
+    width: auto;
+    align-content: center;
+    
+    background-color: #57AFE1;
+    color: #fff;
+    text-align: center;
+    font-weight: 500;
+    border-radius: 180px;
+    
+    padding: 10px 20px;
+
+    box-shadow: 0 6px 16px rgba(84, 168, 224, 0.45);
     transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-#master #content .btn-ecopoint:hover {
+#content a:hover{
     background-color: #3d94cf;
-    transform: translateY(-2px);
+    animation: pula 0.5s ease;
     box-shadow: 0 6px 16px rgba(84, 168, 224, 0.45);
 }
 
+
+/*IMAGEM*/
 #master #img {
     flex: 1;
-    max-width: 540px;
+    width: 20%;
+    max-width: 600px;
     display: flex;
     justify-content: flex-end;
 }
 
-#master #img img {
+#img img{
     width: 100%;
-    height: 390px;
+    height: 400px;
+    max-height: 78.2vh;
+
     object-fit: cover;
-    border-radius: 24px;
+    object-position: center;
+
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+
     box-shadow: 0 14px 32px rgba(35, 66, 34, 0.14);
 }
+
 
 @media (max-width: 900px) {
     #master {
@@ -243,4 +194,4 @@ a, a:link, a:visited, a:active {
     #master #img img {
         height: 280px;
     }
-}*/
+}

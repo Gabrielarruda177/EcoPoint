@@ -167,8 +167,8 @@ header .nav-container nav .nav-btn-panel:hover p {
 
 header .nav-container nav .nav-logout-btn {
     background: transparent;
-    border: 1.3px solid #f4f4f4;
-    color: #f4f4f4;
+    border: 1.3px solid #775d46;
+    color: #775d46;
     padding: 0.5rem 0.8rem;
     border-radius: 180px;
     cursor: pointer;
@@ -177,20 +177,12 @@ header .nav-container nav .nav-logout-btn {
     width: 5rem;
     height: 2.6rem;
     margin: 0.5rem 0 0 3rem;
+
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.nav-logout-btn:hover {
-    background-color: rgba(244, 244, 244, 0.5);
-    border: 1px solid #ffffff;
-}   
-
-.nav-logout-btn:hover p {
-    color: #ffffff;
+.nav-logout-btn:hover p{
     animation: pula 0.3s ease;
-}
-
-.nav-logout-btn p {
-    color: #f4f4f4;
 }
 
 header .nav-container nav #nav-btn-login {
@@ -243,10 +235,14 @@ footer {
 
 .footer-content {
     display: flex;
+    flex-wrap: wrap;
     gap: 50px;
 
     justify-content: center;
     text-align: left;
+
+    flex: 1;
+    min-width: 0;
 }
 
 .sobre-nos-footer, .ecopoints-footer, .areas-restritas-footer,
@@ -295,7 +291,11 @@ footer {
     font-weight: 600;
 
     text-decoration: none;
-    color: #5facd9;
+    color: #a2dc58;
+}
+
+.sobre-nos-footer a:hover{
+    animation: pulando 0.5s ease;
 }
 
 .ecopoints-footer {
@@ -304,6 +304,11 @@ footer {
 
 .ecopoints-footer ul li a, .areas-restritas-footer ul li a{
     color: #f4f4f4;
+}
+
+.ecopoints-footer ul li a:hover, .areas-restritas-footer ul li a:hover{
+    color: #5facd9;
+    text-decoration: underline;
 }
 
 .fale-conosco-footer ul li i{
@@ -409,6 +414,28 @@ footer .copyright-txt{
         z-index: 1;
     }
 }
+
+/*MOBILE - FOOTER*/
+@media(max-width: 768px) {
+
+    footer {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: left;
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-content {
+        flex: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 2.5rem;
+    }
+
+}
+
 
 @keyframes pula {
     50% {
