@@ -363,9 +363,14 @@ footer .copyright-txt {
 
 /* ---- Responsividade (Mobile) ---- */
 @media (max-width: 1000px) {
+
+    header {
+        padding: 1rem;
+    }
+
     header .nav-container {
         justify-content: space-between;
-        padding: 0 1.5rem;
+        padding: 0 0.5rem;
     }
 
     header .nav-container div {
@@ -396,9 +401,11 @@ footer .copyright-txt {
     }
 
     header .nav-container nav a {
-        margin: 0 1rem;
-        width: 90vw;
-        border-bottom: 0.1rem solid #000;        
+        margin: 0 0.5rem;
+        width: auto;
+        display: block;
+        border-bottom: 0.1rem solid #000;  
+        padding-bottom: 0.5rem;      
     }
 
     header .nav-container #nav-links.ativo {
@@ -409,38 +416,19 @@ footer .copyright-txt {
         z-index: 1;
     }
 
-    /* Responsividade do rodapé para telas menores */
-    footer {
-        padding: 2rem 1.5rem;
-    }
-
-    .footer-content {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 2rem;
-    }
-
-    .sobre-nos-footer, .ecopoints-footer, .areas-restritas-footer,
-    .fale-conosco-footer, .academico-footer {
-        width: 100%;
-        align-items: center;
-    }
 
     .fale-conosco-footer ul li {
         display: flex;
         justify-content: center;
         align-items: center;
     }
+
 }
 
 /*MOBILE - FOOTER*/
 @media(max-width: 768px) {
 
     footer {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: left;
         padding: 2rem 1.5rem;
     }
 
@@ -453,7 +441,23 @@ footer .copyright-txt {
         gap: 2.5rem;
     }
 
+    .ecopoints-footer, .areas-restritas-footer,
+    .fale-conosco-footer {
+        width: 100%;
+    }
+
+    .sobre-nos-footer, .academico-footer {
+        width: 60%;
+    }
+
+    .fale-conosco-footer ul li {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
 }
+
 
 
 @keyframes pula {
@@ -465,4 +469,17 @@ footer .copyright-txt {
         transform: translateY(0);
         font-size: 17px;
     }
+}
+
+@keyframes pulando {
+    50% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+main {
+    flex: 1;
 }

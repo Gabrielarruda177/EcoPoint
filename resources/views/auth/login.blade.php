@@ -124,9 +124,9 @@
 
         {{-- Boas-vindas Administrador --}}
         <div class="info-box admin-info">
-            <div class="info-logo-pill">
-                <img src="{{ asset('img/logo-ecopoints.png') }}" alt="EcoPoints" class="info-logo-img">
-            </div>
+            <a href="{{ route('publico.home') }}" class="info-logo-pill-2">
+                <img src="{{ asset('img/logo-slogan-fundo-branco.png') }}" alt="EcoPoints" class="info-logo-img">
+            </a>
             <h2 class="info-heading">Bem-vindo de volta!</h2>
             <p class="info-sub">
                 Gerencie organizações parceiras, valide solicitações cadastrais e acompanhe a rede de coleta de livros em todo o país.
@@ -138,9 +138,9 @@
 
         {{-- Boas-vindas ONG --}}
         <div class="info-box ong-info">
-            <div class="info-logo-pill">
-                <img src="{{ asset('img/logo-ecopoints.png') }}" alt="EcoPoints" class="info-logo-img">
-            </div>
+            <a href="{{ route('publico.home') }}" class="info-logo-pill">
+                <img src="{{ asset('img/logo-principal-fundo-gradiente-escuro.png') }}" alt="EcoPoints" class="info-logo-img">
+            </a>
             <h2 class="info-heading">Portal da Instituição</h2>
             <p class="info-sub">
                 Acesse o painel da sua ONG para gerenciar pontos de coleta, visualizar métricas operacionais e atualizar seus canais de contato.

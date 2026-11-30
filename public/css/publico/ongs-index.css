@@ -1,6 +1,6 @@
 main {
     max-width: 1200px;
-    margin: 25px auto 70px;
+    margin: 50px auto 70px;
     padding: 0 20px;
 }
 
@@ -9,7 +9,7 @@ p {
 }
 
 i {
-    font-size: 0.8rem;
+    font-size: 8px;
 
 }
 
@@ -404,5 +404,17 @@ input[type="search"]::-webkit-search-cancel-button {
 
     .ong-info h2 {
         font-size: 16px;
+    }
+}
+
+/* ============================================================
+    ANIMAÇÕES
+   ============================================================ */
+@keyframes pula {
+    50% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
     }
 }

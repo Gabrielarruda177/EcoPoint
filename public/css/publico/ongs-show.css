@@ -2,9 +2,9 @@
 
 /* WRAPPER */
 .ong-show-wrapper {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem 4rem;
+    max-width: 1200px;
+    margin: 50px auto 70px;
+    padding: 0 20px;    
 }
 
 /* BREADCRUMB */
@@ -21,10 +21,12 @@
     color: #3A7229;
     text-decoration: none;
     font-weight: 600;
-    transition: color 0.2s;
 }
 
-.ong-breadcrumb a:hover { color: #2a5a1a; }
+.ong-breadcrum a:hover {
+    color: #5facd9;
+    text-decoration: underline;
+}
 
 .ong-breadcrumb i {
     font-size: 0.6rem;
@@ -469,4 +471,16 @@
 @media (max-width: 400px) {
     .ong-hero-name { font-size: 1.3rem; }
     .ong-contact-stats { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+    ANIMAÇÕES
+   ============================================================ */
+@keyframes pula {
+    50% {
+        transform: translateY(-3px);
+    }
+    100% {
+        transform: translateY(0);
+    }
 }

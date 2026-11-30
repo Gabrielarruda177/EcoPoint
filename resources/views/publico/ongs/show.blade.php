@@ -12,7 +12,9 @@
 
     {{-- BREADCRUMB --}}
     <nav class="ong-breadcrumb">
-        <a href="{{ route('publico.ongs.index') }}">ONGs</a>
+        <a href="{{ route('publico.home') }}?v=1.0">Início</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="{{ route('publico.ongs.index') }}">As ONGs</a>
         <i class="fa-solid fa-chevron-right"></i>
         <span>{{ $ong->nome }}</span>
     </nav>

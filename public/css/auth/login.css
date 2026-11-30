@@ -174,15 +174,29 @@ body.login-ong-theme header .nav-container .menu-toggle span {
 .info-logo-pill {
     display: inline-flex;
     align-items: center;
-    background: #FFFFFF;
-    padding: 7px 16px;
+    background: none;
+    padding: 2px 8px;
     border-radius: 999px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
     margin-bottom: 1.5rem;
 }
 
+.info-logo-pill-2 {
+    display: inline-flex;
+    align-items: center;
+    background:#F4F4F4;
+    padding: 2px 8px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    margin-bottom: 1.5rem;
+}
+
+.info-logo-pill:hover, .info-logo-pill-2:hover {
+    transform: scale(1.03);
+}
+
 .info-logo-img {
-    height: 34px;
+    height: 55px;
     width: auto;
     display: block;
     object-fit: contain;
